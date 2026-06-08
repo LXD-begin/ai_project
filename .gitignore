@@ -5,10 +5,10 @@ __pycache__/
 
 # pytest / reports
 .pytest_cache/
-api_tests/reports/allure-results/
-api_tests/reports/allure-report/
-api_tests/reports/logs/
-api_tests/reports/.pytest_cache/
+reports/*/allure-results/
+reports/*/allure-report/
+reports/*/logs/
+reports/.pytest_cache/
 
 # IDE / local tools
 .idea/
